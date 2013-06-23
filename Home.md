@@ -1,1 +1,3 @@
-Welcome to the data-centric-programming wiki!
+Welcome to the wiki.
+
+I hope you find the examples and resources useful.
