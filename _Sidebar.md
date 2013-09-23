@@ -5,15 +5,13 @@
 
 ### Python
 
-[[Getting started]]
+[[Getting started with Python]]
 
 
 ### R
 
-[[Getting started]]
-
-[[Configuration]]
+[[Getting started with R]]
 
 [[r_config]]
 
-### Resources and tips
+### Programming resources and tips
