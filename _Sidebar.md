@@ -12,5 +12,6 @@
 
 [[Getting started]]
 
+[[Configuration]]
 
 ### Resources and tips
