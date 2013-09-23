@@ -1,0 +1,15 @@
+# Configuration in general
+
+A typical task is to get data from a remote source like a database. In such cases you typically need to specify a combination of the following properties in one of your functions: username, password, host name, database name and many more. It is common practice for such credentials to be kept in separate repositories with more strict access rules - for security purposes.
+
+So how can you get access to these credentials in your program? One way is to put all your configuration in a YAML file and to read the properties of that file at runtime.
+
+# Example YAML configuration
+
+```
+user: leon
+pw: mypassword
+host: some-random-machine-name.whatever.com
+db: database_name
+
+```
