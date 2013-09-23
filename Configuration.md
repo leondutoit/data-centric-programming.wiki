@@ -13,3 +13,5 @@ host: some-random-machine-name.whatever.com
 db: database_name
 
 ```
+
+Note: in R you need the final line of the YAML file to be a blank new line.
