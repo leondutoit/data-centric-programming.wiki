@@ -14,4 +14,6 @@
 
 [[Configuration]]
 
+[[r_config]]
+
 ### Resources and tips
