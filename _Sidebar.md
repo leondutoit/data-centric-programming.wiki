@@ -2,15 +2,15 @@
 
 [[Introduction]]
 
-
-### Python
-
 [[Getting started with Python]]
 
-
-### R
-
 [[Getting started with R]]
+
+### Topics
+
+[[Configuration]]
+
+[[py_config]]
 
 [[r_config]]
 
