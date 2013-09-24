@@ -1,1 +1,3 @@
 The difference between creating and running a program that does something sophisticated with data on your own machine and deploying that same program to a production environment can be huge. Many small things have to be done in different ways to make sustainable contributions to a production code base. The code snippets, explanations and links in this wiki are designed to make this difference smaller: to help people get their data insights into production with less friction.
+
+The list of topics and examples is by no means exhaustive, but rather a selection things that have been incredibly helpful to me on a daily basis (working on a team that develops a large scale analytics platform and taking ad hoc data analysis to an automated production system). 
