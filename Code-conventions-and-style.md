@@ -1,4 +1,4 @@
-When I first started working in an engineering company - as a data scientist doing mostly infrastructure work for the first year - I know very little about software engineering practices. I was able to code up my data analyses in executables, and understood many of the core concepts of general purpose programming, but I was surprised to encounter such strict coding style rules and conventions. I had just never given it much thought.
+When I first started working in an engineering company - as a data scientist doing mostly infrastructure work for the first year - I knew very little about software engineering practices. I was able to code up my data analyses in executables, and understood many of the core concepts of general purpose programming, but I was surprised to encounter such strict coding style rules and conventions. I had just never given it much thought.
 
 Anyway, it turns out that Python has an official style guide called the [PEP 8 Style Guide for Python Code](http://www.python.org/dev/peps/pep-0008/) - which is more a strong recommendation than anything else. Read it and be wiser.
 
