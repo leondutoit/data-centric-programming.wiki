@@ -1,4 +1,4 @@
-Once again this is not an attempt at being exhaustive, but rather my own view. I try to limit my technology-related information intake online to a few sources and in practice they end up being guided mostly be:
+Once again this is not an attempt at being exhaustive, but rather my own view. I try to limit my technology-related information intake online to a few sources and in practice they end up being mainly:
 
 * [Twitter](https://twitter.com/lcdutoit), since I pretty much exclude nonsense from my feed
 * [Hacker News](https://news.ycombinator.com/), since it is a very clean aggregator of news and mostly pinned with useful comments
