@@ -15,3 +15,11 @@
 [[r_config]]
 
 ### Programming resources and tips
+
+[[Helpful websites]]
+
+[[Code conventions and style]]
+
+[[Good books]]
+
+[[Productivity tips]]
