@@ -10,10 +10,6 @@
 
 [[Configuration]]
 
-[[py_config]]
-
-[[r_config]]
-
 [[Anonymisation]]
 
 ### Programming resources and tips

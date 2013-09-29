@@ -4,7 +4,15 @@ A typical task is to get data from a remote source like a database. In such case
 
 So how can you get access to these credentials in your program? One way is to put all your configuration in a YAML file and to read the properties of that file at runtime.
 
-# Example YAML configuration
+# Using configuration files
+
+To avoid having to copy files from other repositories and to avoid secrets from ending up in your source code you can create a [symbolic link](http://en.wikipedia.org/wiki/Symbolic_link) to the file and reference the symbolic link instead of the file in your script. For example
+
+```
+$ ln -s <path_to_file_with_credentials> <name_of_symbolic_file>
+```
+
+# YAML configuration
 
 ```
 user: leon
@@ -16,10 +24,27 @@ db: database_name
 
 Note: in R you need the final line of the YAML file to be a blank new line.
 
-# Using configuration files
-
-To avoid having to copy files from other repositories and to avoid secrets from ending up in your source code you can create a [symbolic link](http://en.wikipedia.org/wiki/Symbolic_link) to the file and reference the symbolic link instead of the file in your script. For example
+# Python
 
 ```
-$ ln -s <path_to_file_with_credentials> <name_of_symbolic_file>
+import yaml
+
+with open("my_config_file.yaml") as config:
+    config = yaml.load(config)
+
+# access and print configuration
+print config["user"], config["pw"], config["host"], config["db"]
+
 ```
+
+# R
+
+```
+library(YAML)
+
+config <- yaml.load_file("my_config_filename.yaml")
+
+# access and print the properties
+print(c(config$user, config$pw, config$host, config$db))
+```
+
