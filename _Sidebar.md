@@ -14,6 +14,8 @@
 
 [[r_config]]
 
+[[Anonymisation]]
+
 ### Programming resources and tips
 
 [[Helpful websites]]
