@@ -6,6 +6,8 @@
 
 [[Getting started with R]]
 
+[[Getting started with Javascript]]
+
 ### Topics
 
 [[Configuration]]
