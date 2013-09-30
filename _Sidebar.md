@@ -18,6 +18,6 @@
 
 [[Code conventions and style]]
 
-[[Good books]]
+[[Good books and articles]]
 
 [[Productivity tips]]
