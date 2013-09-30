@@ -6,7 +6,7 @@
 
 [[Getting started with R]]
 
-[[Getting started with Javascript]]
+[[Getting started with Javascript and d3]]
 
 ### Topics
 
