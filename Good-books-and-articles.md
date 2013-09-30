@@ -5,7 +5,7 @@ Python:
 * [Problem solving with Algorithms and Data Structures](http://www.amazon.com/Problem-Solving-Algorithms-Structures-Python/dp/1590280539) - also available as [a wiki](http://interactivepython.org/courselib/static/pythonds/index.html)
 
 R
-* (ggplot2: Elegant Graphics for Data Analysis](http://www.amazon.com/ggplot2-Elegant-Graphics-Data-Analysis/dp/0387981403) - by Hadley Wickham (author of many R packages)
+* [ggplot2: Elegant Graphics for Data Analysis](http://www.amazon.com/ggplot2-Elegant-Graphics-Data-Analysis/dp/0387981403) - by Hadley Wickham (author of many R packages)
 
 # Articles
 
