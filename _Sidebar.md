@@ -14,6 +14,8 @@
 
 ### Topics
 
+[[Code conventions and style]]
+
 [[Configuration]]
 
 [[Anonymisation]]
@@ -21,8 +23,6 @@
 ### Programming resources
 
 [[Helpful websites]]
-
-[[Code conventions and style]]
 
 [[Good books and articles]]
 
