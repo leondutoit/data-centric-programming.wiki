@@ -18,7 +18,7 @@
 
 [[Anonymisation]]
 
-### Programming resources and tips
+### Programming resources
 
 [[Helpful websites]]
 
