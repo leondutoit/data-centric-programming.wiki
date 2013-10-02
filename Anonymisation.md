@@ -28,7 +28,7 @@ print data
 
 The [hashlib module](http://docs.python.org/2/library/hashlib.html) is part of the Python standard library so you can import it anytime. 
 
-The example uses the pandas DataFrame's 'apply' instance method to apply a [Python lambda function](http://docs.python.org/2/tutorial/controlflow.html#lambda-forms) aka an [anonymous function](http://en.wikipedia.org/wiki/Anonymous_function) to each row in the column. No explicit loop is necessary, which sits well with a 'vectorised' way of thinking about data.  
+The example uses the pandas DataFrame's `apply` instance method to apply a [Python lambda function](http://docs.python.org/2/tutorial/controlflow.html#lambda-forms) aka an [anonymous function](http://en.wikipedia.org/wiki/Anonymous_function) to each row in the column. No explicit loop is necessary, which sits well with a 'vectorised' way of thinking about data.  
 
 While there are more verbose and perhaps less cryptic ways of doing the same thing, getting to know this style will be very helpful with common data tasks. 
 
@@ -46,4 +46,4 @@ print(data)
 
 The [digest](http://cran.r-project.org/web/packages/digest/digest.pdf) package is not part of base R and has to be installed from CRAN like any other package: `install.packages('digest')`.
 
-The 'sapply' function applies the digets hash function to all rows in the data$msisdn column. We do not need to specify an anonymous function here.
+The `sapply` function applies the `digest` hash function to all rows in the `data$msisdn` column. We do not need to specify an anonymous function here.
