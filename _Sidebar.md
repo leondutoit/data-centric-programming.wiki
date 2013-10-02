@@ -12,6 +12,8 @@
 
 [[Language choices]]
 
+[[Productivity tips]]
+
 ### Topics
 
 [[Code conventions and style]]
@@ -26,4 +28,3 @@
 
 [[Good books and articles]]
 
-[[Productivity tips]]
