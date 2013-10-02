@@ -2,11 +2,15 @@
 
 [[Introduction]]
 
-[[Getting started with Python]]
+### Getting started
 
-[[Getting started with R]]
+[[Python]]
 
-[[Getting started with Javascript and d3]]
+[[R]]
+
+[[Javascript and d3]]
+
+[[Language choices]]
 
 ### Topics
 
