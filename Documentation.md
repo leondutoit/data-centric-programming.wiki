@@ -1,6 +1,6 @@
 Documenting your analysis/project is essential for many reasons. Reading code is harder than reading plain language at best. The more help you provide for others (and yourself in the future) in understanding your code the better. Code is documented at many levels: project, module, class, script, and function for example.
 
-# In general
+### In general
 
 At the project level - if the project consists of many classes and modules working together one typically describes what the application does and how it is structured. The [Hadoop project](http://hadoop.apache.org/), for example, is described at a high level on it's web page.
 
@@ -10,7 +10,7 @@ In object oriented programming, classes are collections of methods that work tog
 
 When the program you have written is composed of different functions and contained in one file or script one will document the script itself and also the individual functions. See, for example, the documentation of the [plot function](https://github.com/hadley/ggplot2/blob/master/R/plot.r) in ggplot2.
 
-# Python
+### Python
 
 A 'docstring' is defined as "[...] a string literal that occurs as the first statement in a module, function, class, or method definition" by [the official Python docstring guideline](http://www.python.org/dev/peps/pep-0257/). A docstring then, is the basic unit that describes code at different levels.
 
@@ -53,7 +53,7 @@ class DataTransformer(object):
 
 Notice how the class is documented at many levels. In the `sql_to_json` method there is a reference to the parameter `:param resultset`. This syntax can be used by a documentation generation system like [Sphinx](http://sphinx-doc.org/index.html). It may be beneficial to your project to consider using this tool - [example](http://pythonhosted.org/an_example_pypi_project/sphinx.html#full-code-example). But anyways, the general point here is to illustrate that in addition to writing code for completing the tasks you want to, it should be common practice to document the code itself. It is best to think of documentation as being part of writing code and to make it a habit.
 
-# R
+### R
 
 Hadley Wickham's Advanced R Programming wiki has a great section describing documentation of R code at all levels of [modules](http://adv-r.had.co.nz/Documenting-packages.html) and [functions](http://adv-r.had.co.nz/Documenting-functions.html).
 
