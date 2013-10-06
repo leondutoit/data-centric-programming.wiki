@@ -1,7 +1,7 @@
 Technology choices, like most choices really, involve trade-offs. The real choice is not so much about finding the option that solves all possible problems, but rather one that solves the critical problems with an acceptable set of costs. The same is obviously true when choosing a programming language for data analysis.
 
 There are a few very important considerations for open source languages and data analysis:
-* does it have a stable and backwards compatible API?
+* does it have a stable and backwards compatible [API](http://en.wikipedia.org/wiki/Application_programming_interface)?
 * how large and how active is the user community?
 * how proficient are your collaborators in the language?
 * will your project be likely to be maintained effectively?
