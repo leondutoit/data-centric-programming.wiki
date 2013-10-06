@@ -45,7 +45,7 @@ class DataTransformer(object):
         """
         self.last_resultset = result_set
         data = pd.DataFrame(np.array(result_set, dtype=object))
-        valid_json = data.to_json(orient='records')
+        valid_json = data.to_json(orient="records")
         self.last_json = valid_json
         return valid_json
 
