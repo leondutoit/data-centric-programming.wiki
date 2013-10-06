@@ -24,7 +24,7 @@ Note: in R you need the final line of the YAML file to be a blank new line.
 
 ### Python
 
-```
+```python
 import yaml
 
 with open("my_config_file.yaml") as config:
@@ -37,7 +37,7 @@ print config["user"], config["pw"], config["host"], config["db"]
 
 ### R
 
-```
+```r
 library(YAML)
 
 config <- yaml.load_file("my_config_filename.yaml")
