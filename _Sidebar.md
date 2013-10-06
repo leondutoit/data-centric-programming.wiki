@@ -18,6 +18,8 @@
 
 [[Code conventions and style]]
 
+[[Documentation]]
+
 [[Configuration]]
 
 [[Anonymisation]]
