@@ -51,7 +51,7 @@ class DataTransformer(object):
 
 ```
 
-Notice how the class is documented at many levels. In the `sql_to_json` method there is a reference to the parameter `:param resultset`. This syntax can be used by a documentation generation system like [Sphinx](http://sphinx-doc.org/index.html). It may be beneficial to your project to consider using this tool - [example](http://pythonhosted.org/an_example_pypi_project/sphinx.html#full-code-example). But anyways, the general point here is to illustrate that in addition to writing code for completing the tasks you want to, it should be common practice to document the code itself. It is best to think of documentation as being part of writing code and to make it a habit.
+Notice how the class is documented at many levels. In the `sql_to_json` method there is a reference to the parameter `:param resultset`. This syntax can be used by a documentation generation system like [Sphinx](http://sphinx-doc.org/index.html). To see how this type of docstring woulf be rendered in HTML take a look at this [example](http://pythonhosted.org/an_example_pypi_project/sphinx.html#function-definitions). But anyways, the general point here is to illustrate that in addition to writing code for completing the tasks you want to, it should be common practice to document the code itself. It is best to think of documentation as being part of writing code and to make it a habit.
 
 ### R
 
@@ -84,4 +84,3 @@ make_density <- function(plot_expression) {
 ```
 
 In this case the documentation conventions used is dictated by what is necessary to produce .Rd files with the R package [roxygen2](http://roxygen.org/). Rd files are the standard way of searching for `help` in R.
-
