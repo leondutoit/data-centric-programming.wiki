@@ -2,6 +2,18 @@ When it comes to teaching people and transferring skills, there are way too many
 
 ### Text editors and IDEs
 
+Whether you use a text editor or an IDE (Integrated Development Environment) or both to programming is a deeply personal choice. If you don't already have a favourite you will naturally develop one or two over time. I do however think it is better to start off programming in a more minimal text editor, since you will absorb more of the language and less of the editor. An as friend of mine once said: "If the language you're using requires you to use an IDE what does that say about the language?". Food for thought.
+
+What is the difference between a text editor and an IDE? I guess it is just a matter of degree. It is probably best that everyone decides for themselves exactly how they are different, but I would say that IDEs are just much more _heavy_. Heavy in the sense that they will have a strong influence on how you write code whereas text editors are more open to customisation according to your own preferences and as a default do not push your writing so much.
+
+I think it is a good idea to have a basic competence in either [emacs](http://www.gnu.org/software/emacs/) or [vim](http://www.vim.org/) - you will most probably have to do things on remote servers where the only editors will be either emacs or vim or [vi](http://en.wikipedia.org/wiki/Vi) or something similar. If you're a Mac user and emacs lover have a look at [Aquamacs](http://aquamacs.org/). Another popular text editor (my work horse and personal favourite) is [Sublime Text](http://www.sublimetext.com/).
+
+Three of the most well known IDEs are [Eclipse](http://www.eclipse.org/), [IntelliJ](http://www.jetbrains.com/idea/) and [NetBeans](https://netbeans.org/). While I use IntelliJ for Java development they are all pretty much the same. 
+
+There are also two notable IDEs specialised for both Python and R. There is [PyCharm](http://www.jetbrains.com/pycharm/) for Python and [RStudio](http://www.rstudio.com/ide/) for R. While I have never worked with either of them I am sure they are both well worth investigating. IDEs, especially RStudio, are not unlike the rich graphical user interfaces found in [Matlab](http://www.mathworks.se/products/matlab/) or [Stata](http://www.stata.com/). 
+
+Ultimately it is not make or break which tool you use, the most important thing is that you get to know it really well and that it helps you get shit done.
+
 ### Avoid the mouse
 
 ### Linux
