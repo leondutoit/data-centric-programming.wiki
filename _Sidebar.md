@@ -28,6 +28,8 @@
 
 [[Logging]]
 
+[[Vagrant VM]]
+
 [[Configuration]]
 
 [[Anonymisation]]
