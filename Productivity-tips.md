@@ -16,6 +16,6 @@ Ultimately it is not make or break which tool you use, the most important thing 
 
 ### Avoid the mouse
 
-### Linux
+### Get to know Linux
 
-### The command line
+### Make the command line your home
