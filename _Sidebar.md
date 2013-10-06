@@ -24,6 +24,10 @@
 
 [[Testing]]
 
+[[Error handling]]
+
+[[Logging]]
+
 [[Configuration]]
 
 [[Anonymisation]]
