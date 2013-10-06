@@ -18,8 +18,6 @@
 
 [[Version control]]
 
-[[The command line]]
-
 [[Code conventions and style]]
 
 [[Documentation]]
