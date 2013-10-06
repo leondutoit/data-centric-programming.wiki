@@ -16,7 +16,7 @@ A 'docstring' is defined as "[...] a string literal that occurs as the first sta
 
 As an example, consider a class with a method that transforms a SQL resultset into serialised JSON data - a common task when transporting data from a relational database to a web browser for visualisation:
 
-```
+```python
 """Project - data transformers for common analytics tasks.
 """
 
@@ -59,7 +59,7 @@ Hadley Wickham's Advanced R Programming wiki has a great section describing docu
 
 It is quite common to produce the same plot for differnt combinations of data. In such cases it is helpful to have a high level function, or functions, that are wrappers around the plotting function you are using. While it may not be absolutely necessary in every case, it can be a good way to reduce code duplication. Let's look at how to document such a case.
 
-```
+```r
 #' Functions that wrap density plot with ggplot2
 #'
 #' \code{plot_data} returns a ggplot object that can define aesthetics for one variable
