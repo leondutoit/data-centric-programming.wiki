@@ -16,6 +16,10 @@ Ultimately it is not make or break which tool you use, the most important thing 
 
 ### Avoid the mouse
 
+Why? Because you can type much faster than you can navigate and click. You have roughly 104 keys at your fingertips which can be combined with 10 fingers to produce a whole lot of keystrokes per minute. Way more than you can click a mouse and move the pointer around the screen. In fact, I would be quite happy if I were able to use my computer without my mouse altogether.
+
+A natural consequence of avoiding the mouse will be that your typing will improve and that you will discover many keyboard shortcuts that will make you much more productive in the long term. Like many other activities, programming with data is a game of marginal and cumulative gains. Imagine how much time you will save over many years if you can do the small stuff faster...
+
 ### Get to know Linux
 
 ### Make the command line your home
