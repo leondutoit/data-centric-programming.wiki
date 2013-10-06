@@ -15,7 +15,7 @@ msisdn,x1,x2
 
 ### Python
 
-```
+```python
 import pandas as pd
 import hashlib 
 
@@ -34,7 +34,7 @@ While there are more verbose and perhaps less cryptic ways of doing the same thi
 
 ### R
 
-```
+```r
 library(digest)
 
 data <- read.csv('msisdn.csv')
