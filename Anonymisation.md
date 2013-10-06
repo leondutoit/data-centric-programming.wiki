@@ -1,6 +1,6 @@
 A common request is to get some data in a csv file for ad hoc analysis. In many cases this data will be on a per-user level. As a provider of such data one cannot give out any information about who these users are. It may be that at some level in the database you're working with you are required to uniquely identify people on their phone numbers (to take on example), but you cannot in good conscience give out this information. So how do you quickly deal with this? Use a [hash function](http://en.wikipedia.org/wiki/Cryptographic_hash_function).
 
-# Hypothetical data
+### Hypothetical data
 
 Suppose you had the following input data in a csv file, and all you had to do was anonymise the phone numbers and leave x1 and x2 unchanged (whatever they may be). Suppose the file is named 'msisdn.csv'.
 
@@ -13,7 +13,7 @@ msisdn,x1,x2
 "+430091909",2,20
 ```
 
-# Python
+### Python
 
 ```
 import pandas as pd
@@ -32,7 +32,7 @@ The example uses the pandas DataFrame's `apply` instance method to apply a [Pyth
 
 While there are more verbose and perhaps less cryptic ways of doing the same thing, getting to know this style will be very helpful with common data tasks. 
 
-# R
+### R
 
 ```
 library(digest)
