@@ -1,4 +1,4 @@
-I strongly recommend [Zed Shaw](https://twitter.com/zedshaw)'s [Learn Python The Hard Way](http://learnpythonthehardway.org/) for beginners. It is filled with both detailed and practical advice that are mostly missing in other introductory texts. Also, it is witty.
+I strongly recommend [Zed Shaw](https://twitter.com/zedshaw)'s [Learn Python The Hard Way](http://learnpythonthehardway.org/) for beginners. It is filled with both detailed and practical advice that are mostly missing in other introductory texts. Also, it is witty. If you're beyond the beginner phase and wan't to go head first into working with data, I strongly recommend reading [Python for Data Analysis](http://shop.oreilly.com/product/0636920023784.do), by Wes McKinney (main author of the pandas library). It is by far the best Python data analysis book out there and probably one of the best books on the topic in any language. 
 
 The following Python modules are all very useful for scientific computing:
 * [numpy](http://www.numpy.org/)
