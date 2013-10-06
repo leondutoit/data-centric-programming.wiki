@@ -16,6 +16,8 @@
 
 ### Topics
 
+[[Version control]]
+
 [[Code conventions and style]]
 
 [[Documentation]]
