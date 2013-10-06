@@ -24,6 +24,6 @@ A natural consequence of avoiding the mouse will be that your typing will improv
 
 Many analysts will earn degrees and gain work experience for many years without ever touching the [Linux operating system](http://www.linux.org/). Being competent with the Linux OS, at least on the command line, is essential if you want to be a proficient data person with open source tools.
 
-Thankfully it is not necessary to abandon your machine's current OS in order to start working with Linux. You can simply start up a [virtual machine](http://en.wikipedia.org/wiki/Virtual_machine) and run a Linux OS on it. Instructions on how to do this can be found in the github [repo](https://github.com/leondutoit/data-centric-programming/) that hosts this wiki. You can read more about the tools used to do this in the section about the Vagrant VM.
+Thankfully it is not necessary to abandon your machine's current OS in order to start working with Linux. You can simply start up a [virtual machine](http://en.wikipedia.org/wiki/Virtual_machine) and run a Linux OS on it. Instructions on how to do this can be found in the github [repo](https://github.com/leondutoit/data-centric-programming/) that hosts this wiki. You can read more about the tools used to do this in the section about the [Vagrant VM](https://github.com/leondutoit/data-centric-programming/wiki/Vagrant-VM).
 
 ### Make the command line your home
