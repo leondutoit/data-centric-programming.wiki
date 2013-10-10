@@ -14,7 +14,7 @@
 
 [[Productivity tips]]
 
-### Topics
+### Fundamentals
 
 [[Version control]]
 
@@ -31,6 +31,10 @@
 [[Vagrant VM]]
 
 [[Configuration]]
+
+### Data topics
+
+[[Working with dates]]
 
 [[Anonymisation]]
 
