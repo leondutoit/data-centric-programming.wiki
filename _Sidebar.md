@@ -16,7 +16,11 @@
 
 ### Fundamentals
 
+[[Command line]]
+
 [[Version control]]
+
+[[Vagrant VM]]
 
 [[Code conventions and style]]
 
@@ -27,8 +31,6 @@
 [[Error handling]]
 
 [[Logging]]
-
-[[Vagrant VM]]
 
 [[Configuration]]
 
