@@ -72,3 +72,7 @@ $ echo "python stupid.py"
 $ chmod 777 run_it.sh
 $ ./run_it.py
 ```
+
+### Make some useful aliases
+
+...
