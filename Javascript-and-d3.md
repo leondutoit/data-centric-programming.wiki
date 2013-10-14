@@ -1,4 +1,4 @@
-If you're serious about communicating your data-based insights to others then you will have be embrace the browser as one of your main presentation environments. This means that any serious data person will have to master Javascript (and HTML and CSS) to some extent - [Codecadem]y(http://www.codecademy.com/) has some great introductory tutorials. 
+If you're serious about communicating your data-based insights to others then you will have be embrace the browser as one of your main presentation environments. This means that any serious data person will have to master Javascript (and HTML and CSS) to some extent - [Codecademy](http://www.codecademy.com/) has some great introductory tutorials. 
 
 The thing with Javascript is: you can't half-half it. It is possible to get things done without ever properly understanding what you're doing, but the language does not enforce well written and maintainable code. So, in order to produce well written and maintainable code you will have to master it and use it responsibly.
 
