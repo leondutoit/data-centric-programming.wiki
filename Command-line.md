@@ -11,12 +11,15 @@ I'll simply use the `$` to indicate the current cursor position. Everything afte
 
 ```bash
 $ echo "Hello there person"
+
 # present working directory
 $ pwd
+
 # manual entry about pwd - use man to read about things
 $ man pwd
 $ man man
 $ ls
+
 # list files and display human readable sizes in long format
 $ ls -alh
 ```
@@ -64,6 +67,7 @@ $ echo "print 4 + 4" >> stupid.py
 $ touch run_it.sh 
 $ echo "echo 'Going to print the answer to 4 + 4 using python'" >> run_it.sh
 $ echo "python stupid.py"
+
 # make the shell script 'executable'
 $ chmod 777 run_it.sh
 $ ./run_it.py
