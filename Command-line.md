@@ -75,4 +75,21 @@ $ ./run_it.py
 
 ### Make some useful aliases
 
-...
+An alias is a keyboard shortcut for the command line. You can define your shortcuts in the `.bash_profile`, if you also make sure to call your `.bashrc` each time (You will see this in the example).
+
+```bash
+# Source bashrc each time a new window is opened
+[[ -r ~/.bashrc ]] && . ~/.bashrc
+
+# shortcut to find files
+alias f='find . -iname'
+
+# avoid irritating typo
+alias cd..='cd ..'
+
+# listing files
+alias ll='ls -al'
+alias lh='ls -alh'
+```
+
+We will see a few more useful ones shortly when discussing [version control](https://github.com/leondutoit/data-centric-programming/wiki/Version-control).
