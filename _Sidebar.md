@@ -32,6 +32,8 @@
 
 [[Logging]]
 
+[[Package management]]
+
 [[Configuration]]
 
 ### Data topics
