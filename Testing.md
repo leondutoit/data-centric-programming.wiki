@@ -4,7 +4,7 @@ The decision to discuss documentation right before testing is intentional. Just 
 
 Before I wrote my first code test the only other place where I had encountered anything similar was statistics and econometrics. There one would typically use tests to ensure that models are not junk, that coefficients can be trusted and so on. Code tests are slightly different though: they are more deterministic. In general a test is a way to check that a part of your code, or the code in its entirety functions as you expect it to. That means that to write a test you have to specify how code should function.
 
-One can do this specification at different levels. If you are testing the expected behaviour of a function then the tests you write are called [unit tests](http://en.wikipedia.org/wiki/Unit_testing). If you are testing the functioning of an application as a whole, or of your application with external components, it is typically called integration [testing](http://en.wikipedia.org/wiki/Integration_testing). Good maintainable code should have solid unit and integration test coverage. 
+One can do this specification at different levels. If you are testing the expected behaviour of a function then the tests you write are called [unit tests](http://en.wikipedia.org/wiki/Unit_testing). If you are testing the functioning of an application as a whole, or of your application with external components, it is typically called [integration testing](http://en.wikipedia.org/wiki/Integration_testing). Good maintainable code should have solid unit and integration test coverage. 
 
 ### Benefits of testing
 
