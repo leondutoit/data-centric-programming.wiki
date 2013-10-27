@@ -4,7 +4,7 @@ The decision to discuss documentation right before testing is intentional. Just 
 
 Before I wrote my first code test the only other place where I had encountered anything similar was statistics and econometrics. There one would typically use tests to ensure that models are not junk, that coefficients can be trusted and so on. Code tests are slightly different though: they are more deterministic. In general a test is a way to check that a part of your code, or the code in its entirety functions as you expect it to. That means that to write a test you have to specify how code should function.
 
-One can do this specification at different levels. If you are testing the expected behaviour of a function then the tests you write are called [unit tests](http://en.wikipedia.org/wiki/Unit_testing). If you are testing the functioning of an application as a whole, or of your application with external components, it is typically called [integration testing](http://en.wikipedia.org/wiki/Integration_testing). Good maintainable code should have solid unit and integration test coverage. 
+One can do this specification at different levels. If you are testing the expected behaviour of a function then the tests you write are called [unit tests](http://en.wikipedia.org/wiki/Unit_testing). If you are testing the functioning of an application as a whole, or of your application with external components, it is typically called [integration testing](http://en.wikipedia.org/wiki/Integration_testing). Good maintainable code should have solid unit and integration test coverage.
 
 ### Benefits of testing
 
@@ -28,7 +28,13 @@ Suppose we have function that adds a binary variable to a pandas DataFrame, base
 ```python
 import pandas as pd
 
-def add_binary_var(df):
+def add_binary_var(df, cutoff_val):
+    """Adds a binary variable to the DataFrame based on a cutoff value.
+    :param df: a pandas DataFrame
+    """
+    df['binary_var'] = [ 1 if df['x'][i] <= cutoff_val else 0
+                        for i in range(len(df)) ]
+    return df
 
 ```
 
@@ -37,21 +43,48 @@ We could then test that this function works as expected by writing a very simple
 ```python
 from cut_off import *
 
-def test_add_binary_var(df):
-add doc and code
+def setup_func():
+    """Gives the full DataFrame with correct results"""
+    return pd.DataFrame({
+                'x': [10, 2, 20, 30, 11, -10, 90]
+                'binary_var':[1, 1, 0, 0, 0, 1, 0]})
+
+def test_add_binary_var():
+    """Test creation of a binary variable with given cutoff value."""
+    correct_df = setup_func()
+    test_df = pd.DataFrame({'x': [10, 2, 20, 30, 11, -10, 90]})
+    test_df_with_binary = add_binary_var(test_df, 10)
+    assert (False not in set(correct_df == test_df_with_binary))
+
 ```
 
-We can run then run the test with nose: `nosetests test_cut_off.py`. This will display information on whether the test passed and if not why not. Needless to say, test cases can become much more complex. The official documentation for the testing libraries will give detailed examples and explanations and are well worth exploring.
+The test says that we expect all comparisons for each cell of the DataFrame to be equal. We can run then run the test with nose: `nosetests test_cut_off.py`. This will display information on whether the test passed and if not why not. Needless to say, test cases can become much more complex. The official documentation for the testing libraries will give detailed examples and explanations and are well worth exploring.
 
 ### Unit testing in R
 
 Writing unit tests with the [testthat](https://github.com/hadley/testthat) package is wonderful. Let's look at an example. Suppose we had a function that checked whether a name is present in a list - allowing for partial matching, like `eon` with `leon`. Suppose that function was in a file called `checker.r`:
 
 ```r
-add doc and code
+#' Find a name in a list with fuzzy matching
+#'
+#' \code{name_in_list} returns a boolean value TRUE/FALSE
+#'
+#' @param name a string to search for
+#' @param list a list of strings to search through
+#'
+#' @example
+#' name_list <- c('eee', 'moar', 'blaurgh', 'leon')
+#' name_in_list('eon', name_list)
+#'
 
 name_in_list <- function(name, list) {
+  comparisons <- sapply(list, function(x) {
+    ifelse(grep(name, x) == 1, TRUE, FALSE)
+  })
+  answer <- !(is.na(match(TRUE, comparisons)))
+  answer
 }
+
 ```
 
 We can write a test and place it in a file called `test_checker.r`:
@@ -61,9 +94,15 @@ library(testthat)
 source('checker.r')
 context('testing that we find a name in a list')
 
-test_that('', {})
+test_that('name is detected when there', {
+  list <- c('whammy', 'phteven', 'markus', 'mucus')
+  expect_that(name_in_list('mark', list), is_true())
+})
 
-test_that('', {})
+test_that('name is not detected when not there', {
+  list <- c('whammy', 'phteven', 'markus', 'mucus')
+  expect_that(name_in_list('mmmmmmmmmanny', list), is_false())
+})
 
 ```
 
