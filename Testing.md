@@ -21,7 +21,7 @@ When I see new code I often read the tests first, just to see how it is supposed
 
 ### Unit testing in Python
 
-The [unittest](http://docs.python.org/2/library/unittest.html) framework is included in the standard library and for many purposes will be good enough. Other like to use [nose](http://nose.readthedocs.org/en/latest/) which is a wrapper and extension of unittest - some may say it is simpler to write tests with nose. A [good introduction] to nose is worth a read. Let's look at an example.
+The [unittest](http://docs.python.org/2/library/unittest.html) framework is included in the standard library and for many purposes will be good enough. Other like to use [nose](http://nose.readthedocs.org/en/latest/) which is a wrapper and extension of unittest - some may say it is simpler to write tests with nose. A [good introduction](http://pythontesting.net/framework/nose/nose-introduction/) to nose is worth a read. Let's look at an example.
 
 Suppose we have function that adds a binary variable to a pandas DataFrame, based on some criteria in a file called `cut_off.py`:
 
