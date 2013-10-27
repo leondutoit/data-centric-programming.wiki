@@ -21,12 +21,50 @@ When I see new code I often read the tests first, just to see how it is supposed
 
 ### Unit testing in Python
 
-The [unittest](http://docs.python.org/2/library/unittest.html) framework is included in the standard library and for many purposes will be good enough. Other like to use [nose](http://nose.readthedocs.org/en/latest/) which is a wrapper and extension of unittest - some may say it is simpler to write tests with nose. Both are good.
+The [unittest](http://docs.python.org/2/library/unittest.html) framework is included in the standard library and for many purposes will be good enough. Other like to use [nose](http://nose.readthedocs.org/en/latest/) which is a wrapper and extension of unittest - some may say it is simpler to write tests with nose. A [good introduction] to nose is worth a read. Let's look at an example.
 
-examples...
+Suppose we have function that adds a binary variable to a pandas DataFrame, based on some criteria in a file called `cut_off.py`:
+
+```python
+import pandas as pd
+
+def add_binary_var(df):
+
+```
+
+We could then test that this function works as expected by writing a very simple test and keeping that in a file called `test_cut_off.py`:
+
+```python
+from cut_off import *
+
+def test_add_binary_var(df):
+add doc and code
+```
+
+We can run then run the test with nose: `nosetests test_cut_off.py`. This will display information on whether the test passed and if not why not. Needless to say, test cases can become much more complex. The official documentation for the testing libraries will give detailed examples and explanations and are well worth exploring.
 
 ### Unit testing in R
 
-Writing unit tests with [testthat](https://github.com/hadley/testthat) is wonderful.
+Writing unit tests with the [testthat](https://github.com/hadley/testthat) package is wonderful. Let's look at an example. Suppose we had a function that checked whether a name is present in a list - allowing for partial matching, like `eon` with `leon`. Suppose that function was in a file called `checker.r`:
 
-examples...
+```r
+add doc and code
+
+name_in_list <- function(name, list) {
+}
+```
+
+We can write a test and place it in a file called `test_checker.r`:
+
+```r
+library(testthat)
+source('checker.r')
+context('testing that we find a name in a list')
+
+test_that('', {})
+
+test_that('', {})
+
+```
+
+The test can be run from within the R console as such: `test_file('test_checker.r')`. This will provide informative output on the test if it fails. A great idea to further fix these ideas and practices is to read about the [chapter about testing](http://adv-r.had.co.nz/Testing.html) in Hadley Wickham's Advanced R book.
