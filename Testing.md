@@ -31,6 +31,7 @@ import pandas as pd
 def add_binary_var(df, cutoff_val):
     """Adds a binary variable to the DataFrame based on a cutoff value.
     :param df: a pandas DataFrame
+    :param cutoff_val: an integer or float
     """
     df['binary_var'] = [ 1 if df['x'][i] <= cutoff_val else 0
                         for i in range(len(df)) ]
