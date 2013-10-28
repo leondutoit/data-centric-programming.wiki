@@ -38,6 +38,8 @@
 
 ### Data topics
 
+[[Data formats]]
+
 [[Working with dates]]
 
 [[Anonymisation]]
