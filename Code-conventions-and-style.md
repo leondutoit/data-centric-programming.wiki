@@ -8,3 +8,6 @@ Style guides and coding conventions are meant to be helpful, not weird and arbit
 
 All of this implies that the author of the code must strive for legibility and consistency. And this is where a common standard for code style is incredibly helpful. Wherever you work and with whomever you collaborate on coding my advice would be to agree on a style guide and to stick with it :)
 
+### Naming things
+
+...
