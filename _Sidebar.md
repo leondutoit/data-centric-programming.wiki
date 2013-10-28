@@ -34,8 +34,6 @@
 
 [[Package management]]
 
-[[Open source licenses]]
-
 [[Configuration]]
 
 ### Data topics
