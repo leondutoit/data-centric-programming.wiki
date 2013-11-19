@@ -32,6 +32,10 @@ The [command line](http://en.wikipedia.org/wiki/Command_line_interface), via you
 
 The [command line](https://github.com/leondutoit/data-centric-programming/wiki/Command-line) section of the wiki shows and discusses some of the essential things you should know to make the command line you home. In the the rest of the wiki I also assume that you are comfortable with what is discussed there, and that you always have access to a running Vagrant virtual machine to replicate the examples.
 
+### Keep accessible notes
+
+TODO
+
 ### Open source licenses
 
 The Open Source Initiative has a [sensible definition](http://opensource.org/osd) of what it means for software to be open source. They also provide a very good [overview](http://opensource.org/licenses) of widely used licenses. Why you should care...
