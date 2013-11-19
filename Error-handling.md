@@ -7,14 +7,33 @@ Both Python and R are dynamically typed languages - the interpreter that parses 
 A good to deal with such sources of error (and also many others) is called defensive programming. Let's take an example where we have a function that needs to make sure that parameter inputs are of a specific type. Let's check out the Python example first.
 
 ```python
+import math
 
-def somefun():
+def log_num(num, base):
+    if num <= 0:
+        return "Cannot log: ", num
+    elif base == 10:
+        return math.log(num, base)
+    elif base == "e":
+        return math.log(num)
+
 ```
+
+The R implementation of this silly function is pretty much the same.
 
 ```r
 
-somefun <- function() {}
+log_num <- function(num, base) {
+  if (num <= 0)
+    paste('Cannot log:', num)
+  else if (base == 10)
+    log(num, base)
+  else if (base == 'e')
+    log(num)
+}
 
 ```
+
+Although the examples may be silly the general strategy proves very useful when working with dynamic languages. Of course, languages have built-in capabilities to deal with errors - this is called exception handling.
 
 ### Exception handling
