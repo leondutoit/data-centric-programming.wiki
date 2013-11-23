@@ -37,3 +37,65 @@ log_num <- function(num, base) {
 Although the examples may be silly the general strategy proves very useful when working with dynamic languages. Of course, languages have built-in capabilities to deal with errors - this is called exception handling.
 
 ### Exception handling
+
+Defensive programming can only take you so far. Programs can fail in unexpected ways and programming languages have built-in capabailities for dealing with such failures. In general this is called exception handling. When something happens that should not - like a function that expects a value gets nothing instead, then the execution of the program will throw an exception to the caller of the function. Many times this can cause an entire program to halt.
+
+But not all program failures are equal. If you can write your program in a way that when it fails it provides helpful information to someone inspecting the failure, then you've come a long way. This means that one should use exceptions to provide helpful error messages so that people can figure out what went wrong and fix it. This becomes especially helppful as programs grow larger and as complexity increases.
+
+### Python
+
+Let's look at how we can use Python's exception handling mechanisms to provide helpful messages when we try to read data from a csv file into memory.
+
+```python
+
+import pandas as pd
+
+def get_data_from_file(filename):
+    """Read data from csv file into pandas DataFrame.
+    :param filename: string for file to read
+    """
+    try:
+        data = pd.read_csv(filename)
+        return data
+    except IOError as e:
+        print "Could not read - file: %s not found" % filename
+    finally:
+        print "Pandas tried to get the data for %s, hope it worked :)" % filename
+
+data = get_data_from_file('my_data_file.csv')
+print data.head()
+
+```
+
+### R
+
+A typical program in the data science world would be a script that gets new data from some external source, does some transformation of the data and then stores the results in some form somewhere else. Whenever networking is involved such programs can fail because databases may be temporarily unavailable or because of some other unrelated network issue.
+
+Imagine we had a function as part of our data pipeline that removed outliers from a data frame. But also imagine that this data frame was fetched from a remote database and that we had to deal with the possibility that the database would be unavailable at the time of calling the function. Let;s look at one way to use R's exception handling to deal with this in a graceful way.
+
+```r
+
+#' Filter outliers from a data frame
+#'
+#' This function removes unwanted observations from a data frame.
+#'
+#' @param df data frame
+#'
+
+filter_outliers <- function(df) {
+  func_and_param <- length(as.list(match.call()))
+  if (func_and_param == 1) {
+    df <- get_backup_from_db()
+  }
+  tryCatch(
+    subset(df, df$target_column < 1000),
+    error = function(c) { message(paste('Critical problem -', c)) },
+    warning = function(c) { message(paste('Non-critical problem -', c)) },
+    message = function(c) { message(conditionMessage(c)) },
+    finally = cleanup_local_disk()
+  )
+}
+
+```
+
+
