@@ -32,7 +32,8 @@ def list_average(input_list):
     return ave
 
 def multiple_list_averages(*args):
-    averages = map(list_average, [args])
+    input_lists = args
+    averages = map(list_average, [input_lists])
     return averages
 
 ```
