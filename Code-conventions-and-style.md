@@ -10,4 +10,31 @@ All of this implies that the author of the code must strive for legibility and c
 
 ### Naming things
 
-...
+Things in programs have names. Modules, classes, functions, variables, tests, parameters - all of them have names.  Those names should help the reader and the writer of the code to make sense of what is going on. To give a concrete example, consider these two code snippets, each of which do the exact same thing:
+
+With bad names:
+```python
+
+def a(i):
+    x = sum(i)/len(i)
+    return x
+
+def morea(*args):
+    return map(a, [args])
+
+```
+
+With good names:
+```python
+
+def list_average(input_list):
+    ave = sum(input_list)/len(input_list)
+    return ave
+
+def multiple_list_averages(*args):
+    averages = map(list_average, [args])
+    return averages
+
+```
+
+In the second case there is intentional descriptive content added to function names, variables and parameters. This makes for much easier reading and understanding. In general one should strive to give useful names to everything - your readers (including your future self) will be thankful for it.
