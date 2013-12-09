@@ -127,4 +127,31 @@ The python standard library [tutorial](http://docs.python.org/2/howto/logging.ht
 
 ### R
 
-The same general principles discussed above apply in the case of R.
+The same general principles discussed above apply in the case of R. There are several choices for packages to do logging in R, but one of my favourites is [rlogging](https://github.com/mjkallen/rlogging). I like it for its simplicity.
+
+R has three builtin commands called `message()`, `warning()` and `stop()` - each can be used to send output to the console. The rlogging package uses these existing functions to write pretty output to log files. `message()` is linked to `INFO` level. `warning()` is linked to both `INFO` and `WARNING` levels. And `stop()` is linked to `INFO`, `WARNING` and `STOP` levels.
+
+Let's see it in action.
+```r
+# load it 'silently'
+suppressMessages(library(rlogging))
+SetLogFile('mylogfile.log')
+
+do_something <- function() {
+  message('this will be in your log file :)')
+  warning('I think something will soon go wrong...')
+  stop('The end of the world is upon us - exiting.')
+}
+
+do_something()
+```
+
+If you put the code into a file called `rlog.r` and do `Rscript --vanilla rlog.r`, and then `less mylogfile.log` you should see something like this:
+
+```
+[2013-12-09 14:38:28] [INFO] this will be in your log file :)
+[2013-12-09 14:38:28] [WARN] I think something will soon go wrong...
+[2013-12-09 14:38:28] [STOP] The end of the world is upon us - exiting.
+```
+
+Plain and simple. Then it is just a matter of using the `message()`, `warning()` and `stop()` functions cleverly throughout your code. that will probably involve some trial and error.
