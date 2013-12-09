@@ -34,8 +34,8 @@ The [command line](https://github.com/leondutoit/data-centric-programming/wiki/C
 
 ### Keep accessible notes
 
-TODO
+It takes time to learn things well enough that you can just do it without thinking or looking at a reference. Some routine things I'm sure I will never remember - and never want to for that matter. To help your brain, keep notes of small code snippets like useful command line tricks or code snippets for common problems. I have a directory called `programming_notes` where I keep plain text files with helpful notes about things I can't remember, things I still want to learn and articles I want to read or keep a reference to. Being a sublime text user, I always have this folder open in my text editor and can jump to a file within a second. You should think about doing the same kind of thing.
 
 ### Open source licenses
 
-The Open Source Initiative has a [sensible definition](http://opensource.org/osd) of what it means for software to be open source. They also provide a very good [overview](http://opensource.org/licenses) of widely used licenses. Why you should care...
+The Open Source Initiative has a [sensible definition](http://opensource.org/osd) of what it means for software to be open source. They also provide a very good [overview](http://opensource.org/licenses) of widely used licenses. You will be using plenty of open source software and maybe even making some of your own, and knowing the licenses attached to different pieces of code is essential in this case.
