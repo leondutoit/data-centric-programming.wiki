@@ -1,3 +1,3 @@
-Welcome to the wiki.
+Welcome.
 
-I hope you find the examples and resources useful.
+This is the place for you if you want to learn how to do practical data science.
