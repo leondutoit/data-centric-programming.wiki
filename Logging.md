@@ -16,7 +16,7 @@ When specifying log messages in your code, you should think about what level to 
 
 ### Python
 
-The python standard library [tutorial](http://docs.python.org/2/howto/logging.html#logging-basic-tutorial) on logging is an excellent reference. Before you can start logging you have to create a logger. When you create a logger you will also configure the logger to output messages in a file, for example, at a certain level. You can do the configuration through code or through a configuration file. 
+Before you can start logging you have to create a logger. When you create a logger you will also configure the logger to output messages in a file, for example, at a certain level. You can do the configuration through code or through a configuration file. 
 
 Here's an example of setting up logging to the console in code.
 
@@ -122,6 +122,8 @@ do_a_thing()
 ```
 
 If you save the config in a file called `logg_conf.yaml` and the python code in a file called `logging_example.py` - both in the same directory - and then do `python logging_example.py` you should see the exact same behaviour as in the previous example. Except this time the code is much cleaner and more maintainable.
+
+The python standard library [tutorial](http://docs.python.org/2/howto/logging.html#logging-basic-tutorial) on logging is an excellent reference if you want more information. 
 
 ### R
 
