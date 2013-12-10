@@ -12,9 +12,9 @@
 
 [[Language choices]]
 
-[[Productivity tips]]
-
 ### Fundamentals
+
+[[Productivity tips]]
 
 [[Command line]]
 
