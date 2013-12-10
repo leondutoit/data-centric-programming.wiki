@@ -38,11 +38,15 @@
 
 ### Data topics
 
+[[Databases]]
+
 [[Data formats]]
 
 [[Working with dates]]
 
 [[Anonymisation]]
+
+### Visualisation
 
 ### Programming resources
 
