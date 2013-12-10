@@ -36,7 +36,7 @@
 
 [[Configuration]]
 
-### Data topics
+### Working with data
 
 [[Databases]]
 
