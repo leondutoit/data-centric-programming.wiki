@@ -22,13 +22,20 @@ $ . my_new_env/bin/activate
 (my_new_env)$ echo "pandas==0.12.0" >> requirements.txt
 (my_new_env)$ pip install -r requirements.txt
 (my_new_env)$ deactivate
-
 ``` 
 
 That should work most of the time, although installing packages such as numpy and pandas which contain lots of C/Cython code that is compiled upon install can be quite painful. That is partly why [conda](http://docs.continuum.io/conda/) exists. 
 
 Conda is a new dependency management system created by the folks at [continuum](http://continuum.io/) designed to deal with native installs in a much better way. While it is not yet industry standard by any means, and not always necessary either, it is likely to gain ground in the data community. I'm not going to cover it just yet but will probably update the wiki with some pointers about it in the near future. In the meantime check our their docs.
 
+
+### R
+
+A first way to manage R project dependencies is to create your own dependencies file - a simple R script with install instructions - keep this in the project folder, and provide instructions to always run this before running the project (or once after each change to the file) to make sure the execution environment works. This is a manual and also simple solution that can suffice in many cases, even though it is a bit naive. 
+
+There are two ways to install packages in R: firstly, through package available on `CRAN` using `install.packages('package_name')` in the R console; secondly, from github using `devtools::install_github('package_name', 'author_github_name')`. Lately, many packages are first (and sometimes exclusively) available from github, before being available on CRAN. Especially new and interesting ones. It is a good idea to become familiar with this part of package installation.
+
+An example setup of such a simple system would be as follows. Create a file called `dependencies.r` and put this in it.
 
 
 
