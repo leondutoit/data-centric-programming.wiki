@@ -6,7 +6,25 @@ This means that a big part of data centric programming is managing your packages
 
 ### Python
 
-easy_install, pip and venv, conda
+The first thing you need to do is get [pip](http://www.pip-installer.org/en/latest/) and [virtualenv](http://www.virtualenv.org/en/latest/). Python comes with an installer utility called `easy_install` which you can use to install `pip` - the de facto package installer and manager for Python. Just do `$ sudo easy_install pip` to install it globally on your machine.
+
+Now it is quite normal to have multiple Python projects on your machine, or on a machine. Each one typically depends on a set of packages, each with a specific version. To keep each project separate from the others and to avoid conflicts between package dependencies the recommended method is to use `virtualenv` a system for creating and maintaining isolated Python virtual environments. Just do `$ sudo pip install virtualenv`.
+
+It is good practice to create a virtual environment for each large Python project you have. You can then deploy your project with the environment, or just build the environment where the project will run. This makes for a more robust execution environment. It is a good idea to keep a list of dependencies in a file along with their versions. You can then include this file in your repository. Let's look at an example of creating a virtual environment and installing dependencies into it:
+
+```bash
+$ sudo easy install pip 
+$ sudo pip install virtualenv
+$ virtualenv my_new_env --distribute # use distribute to force the usage of pip when installing numpy
+$ . my_new_env/bin/activate
+(my_new_env)$ touch requirements.txt
+(my_new_env)$ echo "numpy==1.8.0" >> requirements.txt
+(my_new_env)$ echo "pandas==0.12.0" >> requirements.txt
+(my_new_env)$ pip install -r requirements.txt
+(my_new_env)$ deactive # to leave the virtual environment
+``` 
+
+That _should_ work most of the time, although installing packages such as numpy and pandas which contain lots of C/Cython code that is compiled upon install can be quite painful. That is partly why [conda](http://docs.continuum.io/conda/) exists. Conda is a new dependency management system created by the folks at [continuum.io](http://continuum.io/) designed to deal with native installs in a much better way. While it is not yet industry standard by any means, and not always necessary either, it is likely to gain ground in the data community. I'm not going to cover it _just_ _yet_ but will probably update the wiki with some pointers about it in the near future. In the meantime check our their docs...
 
 ### R
 
