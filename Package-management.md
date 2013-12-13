@@ -52,3 +52,5 @@ install_github('rlogging', 'mjkallen')
 ```
 
 You can then install these by doing `$ chmod 777 dependencies.r` and then running the script `$ sudo ./dependencies.r`.
+
+RStudio is currently working on a dependency management system that will resemble Python's virtualenv - called [packrat](https://github.com/rstudio/packrat). It is still only at version 0.1.0 so it can be a bit rough around the edges still (like needing a specific version of the `tar` program for it to work). In any case, their tutorial is very good. You can find more info on the [github site](https://github.com/rstudio/packrat).
