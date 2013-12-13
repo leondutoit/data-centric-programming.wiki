@@ -17,12 +17,16 @@ $ sudo easy install pip
 $ sudo pip install virtualenv
 $ virtualenv my_new_env --distribute # use distribute to force the usage of pip when installing numpy
 $ . my_new_env/bin/activate
-(my_new_env)$ touch requirements.txt
-(my_new_env)$ echo "numpy==1.8.0" >> requirements.txt
-(my_new_env)$ echo "pandas==0.12.0" >> requirements.txt
-(my_new_env)$ pip install -r requirements.txt
-(my_new_env)$ deactivate
-``` 
+```
+
+You can then create a file called `requirements.txt` and put the following inside it:
+
+```
+numpy==1.8.0
+pandas==0.12.0
+```
+
+The simpley run `pip install -r requirements.txt`. To exit the virtual environment do `deactivate`. 
 
 That should work most of the time, although installing packages such as numpy and pandas which contain lots of C/Cython code that is compiled upon install can be quite painful. That is partly why [conda](http://docs.continuum.io/conda/) exists. 
 
@@ -38,4 +42,13 @@ There are two ways to install packages in R: firstly, through package available 
 An example setup of such a simple system would be as follows. Create a file called `dependencies.r` and put this in it.
 
 
+```r
+#!/usr/bin/Rscript --vanilla
+options('repos'='http://cran.uib.no/') # you have to specify a cran mirror
+install.packages('codetools')
+install.packages(c('DBI', 'RPostgreSQL', 'yaml', 'devtools', 'testthat'), dep=TRUE)
+library(devtools)
+install_github('rlogging', 'mjkallen')
+```
 
+You can then install these by doing `$ chmod 777 dependencies.r` and then running the script `$ sudo ./dependencies.r`.
