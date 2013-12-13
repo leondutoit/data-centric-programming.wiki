@@ -29,4 +29,22 @@ That should work most of the time, although installing packages such as numpy an
 Conda is a new dependency management system created by the folks at [continuum.io](http://continuum.io/) designed to deal with native installs in a much better way. While it is not yet industry standard by any means, and not always necessary either, it is likely to gain ground in the data community. I'm not going to cover it _just_ _yet_ but will probably update the wiki with some pointers about it in the near future. In the meantime check our their docs.
 
 
+### R
+
+A first way to manage R project dependencies is to create your own dependencies file - a simple R script with install instructions - keep this in the project folder, and provide instructions to always run this before running the project (or once after each change to the file) to make sure the execution environment works. This is a manual and also simple solution that can suffice in many cases, even though it is a bit naive. An example setup of such a simple system would be as follows. Create a file called `dependencies.r` and put this in it:
+
+```r
+#!/usr/bin/Rscript --vanilla
+options('repos'='http://cran.uib.no/') # you have to specify a cran mirror
+install.packages('codetools')
+install.packages(c('DBI', 'RPostgreSQL', 'yaml', 'devtools', 'testthat'), dep=TRUE)
+library(devtools)
+install_github('rlogging', 'mjkallen')
+```
+
+Then to install the packages:
+```bash
+$ chmod 777 dependencies.r
+$ sudo ./dependencies.r
+```
 
