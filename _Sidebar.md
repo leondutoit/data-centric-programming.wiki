@@ -38,15 +38,19 @@
 
 ### Working with data
 
-[[Databases]]
-
 [[Data formats]]
+
+[[Databases]]
 
 [[Working with dates]]
 
 [[Anonymisation]]
 
 ### Visualisation
+
+[[Exploration versus presentation]]
+
+[[stuff]]
 
 ### Programming resources
 
