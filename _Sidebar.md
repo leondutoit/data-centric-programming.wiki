@@ -50,7 +50,23 @@
 
 [[Exploration versus presentation]]
 
-[[stuff]]
+[[Important choices]]
+
+[[Aspects of exploration]]
+
+[[Tools for exploration]]
+
+[[Aspects for presentation]]
+
+[[Tools for presentation]]
+
+### Tools
+
+[[Big data wat?]]
+
+[[The cloud]] 
+
+[[Analytics systems]]
 
 ### Programming resources
 
