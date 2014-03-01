@@ -1,1 +1,13 @@
-to be done :)
+### Relational - what it means to you
+
+### SQL
+
+### PostgreSQL
+
+### Tables, views and schemas
+
+### select and friends
+
+### Indexes
+
+### Functions
