@@ -7,3 +7,4 @@
 
 ### General
 * [On trying and asking](https://blogs.akamai.com/2013/10/you-must-try-and-then-you-must-ask.html)
+* [Peopleware: Productive Projects and Teams ](http://www.amazon.com/Peopleware-Productive-Projects-Teams-3rd/dp/0321934113/) I seriously think everyone working in software and data analysis should read this. Everyone.
