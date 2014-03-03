@@ -46,7 +46,16 @@ write.csv(df, "myfile_modified_again.csv", row.names = FALSE)
 
 JSON is short for JavaScript Object Notation. It is hard to overstate the importance of JSON in data analysis. It is important because of its wide-spread use in data interchange (sending data over the network) and its flexibility in storing multidimensional data in a "flat-file" like way. It is also incredibly useful since it is a native data storage format in Javascript and resembles familiar data structures in other programming languages: key-value stores. It is also a compound data type in many databases. The official specification is documented on [json.org](http://json.org/). 
 
-To make things a bit more concrete before discussing JSON more, let's look at what the CSV file above would look like in JSON format. One option is this:
+To make things a bit more concrete before discussing JSON more, let's look at what the CSV file above would look like in JSON format. Recall the CSV file looked like this:
+
+```csv
+"day","sleep"
+1,8
+2,3
+3,6
+```
+
+One JSON representation of this data is this:
 
 ```json
 {
@@ -55,7 +64,7 @@ To make things a bit more concrete before discussing JSON more, let's look at wh
 }
 ```
 
-Another option is this:
+Another option looks like this:
 
 ```json
 {
