@@ -36,6 +36,8 @@
 
 [[Configuration]]
 
+[[Lingo]]
+
 ### Working with data
 
 [[Delimited and JSON data]]
