@@ -38,11 +38,15 @@
 
 ### Working with data
 
-[[Data formats]]
+[[Delimited and JSON data]]
+
+[[Working with JSON]]
 
 [[Databases]]
 
-[[Working with dates]]
+[[REST APIs]]
+
+[[Dates]]
 
 [[Anonymisation]]
 
