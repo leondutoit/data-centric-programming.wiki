@@ -59,29 +59,31 @@ One JSON representation of this data is this:
 
 ```json
 {
-    "": [],
-    "": []
+    "day": [1, 2, 3],
+    "sleep": [8, 3, 6]
 }
 ```
 
-Another option looks like this:
+In this case the JSON is composed of two key-value pairs. Each one corresponds to a column in the CSV file. The key is the name of the column and the value is an array of values. Another option looks like this:
 
 ```json
 {
-    {
-        "": ,
-        "":
+    [{
+        "day": 1,
+        "sleep": 8
     },
     {
-        "": ,
-        "":
+        "day": 2,
+        "sleep": 3
     },
     {
-        "": ,
-        "":
-    }
+        "day": 3,
+        "sleep": 6
+    }]
 }
 ```
+
+In this case the JSON has an array with three objects, each one with two key-value pairs. The key names, as before, are the column names, and the values are the values in the columns that correspond to particular rows. It is inside an array because there is a specific order to the values that have to be preserved. In the example we could, therefore, produce the same CSV file from two different JSON data structures.
 
 the [JSON-stat](http://json-stat.org/) format for tabular data.
 
