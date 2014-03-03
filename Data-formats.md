@@ -14,7 +14,7 @@ $ echo "2, 2" >> myfile.csv
 $ echo "3, 10" >> myfile.csv
 ```
 
-Let's read it, transform it and write it out to a new file with Python pandas and R.
+Let's read it, transform it and write it out to a new file with Python pandas and R. In both cases, data is read into dataframes.
 
 ### Python pandas file IO
 
@@ -34,6 +34,13 @@ This will create a new csv file with the squares of the input values. There are 
 
 ### R file IO
 
+Let's use the standard library functions:
+
+```r
+df <- read.csv("myfile.csv")
+df <- df*df
+write.csv(df, "myfile_modified_again.csv", row.names = FALSE)
+```
 
 ### JSON
 
