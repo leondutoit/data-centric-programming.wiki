@@ -6,17 +6,27 @@ The workhorses of data analysis are delimited files - tab and comma-separated fi
 
 ### File IO with python pandas
 
-Let's look at reading and writing CSV files with pandas. Suppose we have a small CSV file:
+IO is short for Input/Output. Let's look at reading and writing CSV files with pandas. Suppose we have a small CSV file:
 
 ```
 $ touch myfile.csv
 $ echo "day, sleep" >> myfile.csv
+$ echo "1, 8" >> myfile.csv
+$ echo "2, 2" >> myfile.csv
+$ echo "3, 10" >> myfile.csv
 ```
 
 ```python
 import pandas as pd
-doshit
+
+df = pd.read_csv("myfile.csv")
+print df # have a look
+# square the values for some nonsense computation
+df = df.apply(lambda x: x*x, axis = 0)
+df.to_csv("myfile_modified.csv")
 ```
+
+This will create a new csv file with the squares of the input values. There are many options to control formatting when reading and writing files. Check them out.
 
 ### File IO with R
 
