@@ -4,9 +4,7 @@ This section is not about data types - such as integers, floating point numbers,
 
 The workhorses of data analysis are delimited files - tab and comma-separated files often referred to as TSV and CSV files. This should be familiar to almost anyone who has read this far, so I won't spend much time on it. Both python and R have good tools for reading and writing from such files.
 
-### File IO with python pandas
-
-IO is short for Input/Output. Let's look at reading and writing CSV files with pandas. Suppose we have a small CSV file:
+Suppose we have a small CSV file:
 
 ```
 $ touch myfile.csv
@@ -15,6 +13,12 @@ $ echo "1, 8" >> myfile.csv
 $ echo "2, 2" >> myfile.csv
 $ echo "3, 10" >> myfile.csv
 ```
+
+Let's read it, transform it and write it out to a new file with Python pandas and R.
+
+### Python pandas file IO
+
+IO is short for Input/Output. Let's look at reading and writing CSV files with pandas. 
 
 ```python
 import pandas as pd
@@ -28,7 +32,7 @@ df.to_csv("myfile_modified.csv")
 
 This will create a new csv file with the squares of the input values. There are many options to control formatting when reading and writing files. Check them out.
 
-### File IO with R
+### R file IO
 
 
 ### JSON
