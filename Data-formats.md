@@ -2,7 +2,9 @@ This section is not about data types - such as integers, floating point numbers,
 
 ### Delimited files
 
-tsv, csv the workhorses
+The workhorses of data analysis are delimited files - tab and comma-separated files often referred to as TSV and CSV files. This should be familiar to almost anyone who has read this far, so I won't spend much time on it. Both python and R have good tools for reading and writing from such files.
+
+
 
 tools and workflows
 
