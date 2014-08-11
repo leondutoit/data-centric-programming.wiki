@@ -30,11 +30,11 @@
 
 [[Error handling]]
 
+[[Configuration]]
+
 [[Logging]]
 
 [[Package management]]
-
-[[Configuration]]
 
 [[Package development]]
 
