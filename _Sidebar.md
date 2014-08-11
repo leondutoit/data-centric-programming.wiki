@@ -42,9 +42,9 @@
 
 ### Working with data
 
-[[Delimited and JSON data]]
+[[Delimited data]]
 
-[[Working with JSON]]
+[[JSON data]]
 
 [[Databases]]
 
