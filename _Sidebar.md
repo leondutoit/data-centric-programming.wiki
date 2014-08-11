@@ -38,8 +38,6 @@
 
 [[Package development]]
 
-[[Lingo]]
-
 ### Working with data
 
 [[Delimited data]]
