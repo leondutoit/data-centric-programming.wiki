@@ -12,7 +12,7 @@
 
 [[Language choices]]
 
-### Fundamentals
+### Software fundamentals
 
 [[Productivity tips]]
 
