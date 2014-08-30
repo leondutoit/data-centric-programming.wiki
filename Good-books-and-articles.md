@@ -30,3 +30,6 @@
 ### General
 * [On trying and asking](https://blogs.akamai.com/2013/10/you-must-try-and-then-you-must-ask.html)
 * [Peopleware: Productive Projects and Teams ](http://www.amazon.com/Peopleware-Productive-Projects-Teams-3rd/dp/0321934113/) This is the most profound book on software development I've ever read, It deals with human behaviour and institutional design. I recommend this to everyone.
+* [Don't kill math](http://www.evanmiller.org/dont-kill-math.html)
+* [Predictive analytics: what is it good for?](http://www.evanmiller.org/predictive-analytics.html)
+* [In praise of small data](http://www.evanmiller.org/small-data.html)
