@@ -50,6 +50,8 @@
 
 [[Dates]]
 
+[[Tabular data manipulation]]
+
 [[Anonymisation]]
 
 ### Visualisation
