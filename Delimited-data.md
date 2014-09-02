@@ -16,6 +16,11 @@ Once again, the `pandas` library provides wonderful high-level tools for reading
 ```python
 import pandas as pd
 df = pd.read_csv("ex.csv")
+df["col4"] = ["me", "you", "me"]
+belongings = df.groupby('col4').mean() # how much do each of us have?
+belongings.to_csv("grouped_ex.csv", sep = ",", float_format = "%d", header = True, quoting = False)
 ```
+
+When writing the grouped results to a csv file one can specify many different details. Here I chose the name, the delimiter, the way that floating point numbers should be formatted, that I wanted column names in the header and lastly that there should be no quotes around strings. Doing the same using only the python standard library would be much more typing and typically more error prone. It is a good idea to use higher level functions when you can, especially in the context of data analysis.
 
 ### R
