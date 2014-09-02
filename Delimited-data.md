@@ -29,6 +29,47 @@ Due to R's explicit focus on statistical computing it does a much better job at 
 
 ```R
 df <- read.csv("ex.csv", stringsAsFactors = FALSE) # set this to false to get useful string types
-# do stuff
+df$col4 <- c("me", "you", "me")
+transformed_ex <- aggregate(df, by = list(df$col4), FUN = mean)[1:4]
+names(transformed_ex) <- c('col4', 'col1', 'col2', 'col3')
 write.csv(df, "transformed_ex.csv", quote = FALSE, row.names = FALSE, col.names = TRUE)
 ```
+
+There are two aspects things to address here: File reading and tabular data manipulation. Base R does a good job of reading files when your data is small, but with medium sized files (e.g 1 Gig and up) run-times for file reading become uncomfortably slow. The solution is to use a library: [data.table](https://github.com/Rdatatable/data.table). `data.table` has a function for file reading called `fread` that is orders of magnitude faster than base R. Simply do this...
+
+```R
+install.packages('data.table')
+library(data.table)
+fread("large_file.csv")
+```
+
+...and you'll have your data in a data frame ready for manipulation.
+
+The second aspect is tabular data manipulation. In the Python section above the `pandas` library is used to perform a grouping and aggregation operation on the data. Doing such tabular data manipulation is much of the bread and butter of practical data science. In R one has roughly three options for working with tabular data - each depending on the use case and/or personal preference: 1) use only `base R`; 2) use `data.table`, or; 3) use `dplyr`. 
+
+As the tiny data manipulation example above showed it takes some extra work to get the data into a neat format in R, compared to Python and pandas. It can also be slow in comparison. For those reasons libraries like `data.table` and `dplyr` are often much better suited to the task. Below I show how to do the aggregation with both:
+
+```R
+library(data.table)
+library(dplyr)
+df <- read.csv("ex.csv", stringsAsFactors = FALSE)
+df$col4 <- c("me", "you", "me")
+
+# with data.table
+dt_aggregated <- data.table(df)[, 
+  list(
+    col1 = mean(col1), 
+    col2 = mean(col2), 
+    col3 = mean(col3)), 
+  by = col4]
+
+# with dplyr
+dp_aggregated <- df %>%
+  group_by(col4) %>%
+  summarise(
+    col1 = mean(col1),
+    col2 = mean(col2),
+    col3 = mean(col3))
+```
+
+Both yield the same results but have different approaches to syntax and implementation. 
