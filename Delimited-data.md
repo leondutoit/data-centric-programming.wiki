@@ -24,3 +24,11 @@ belongings.to_csv("grouped_ex.csv", sep = ",", float_format = "%d", header = Tru
 When writing the grouped results to a csv file one can specify many different details. Here I chose the name, the delimiter, the way that floating point numbers should be formatted, that I wanted column names in the header and lastly that there should be no quotes around strings. Doing the same using only the python standard library would be much more typing and typically more error prone. It is a good idea to use higher level functions when you can, especially in the context of data analysis.
 
 ### R
+
+Due to R's explicit focus on statistical computing it does a much better job at providing high-level tools for dealing with file reading and writing than Python's standard library. Suppose we want to read the file called `ex.csv`, do some manipulation and write the new data to another file:
+
+```R
+df <- read.csv("ex.csv", stringsAsFactors = FALSE) # set this to false to get useful string types
+# do stuff
+write.csv(df, "transformed_ex.csv", quote = FALSE, row.names = FALSE, col.names = TRUE)
+```
