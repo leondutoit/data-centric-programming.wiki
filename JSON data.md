@@ -1,12 +1,12 @@
 Just like delimited data, [JSON](http://json.org/) data, short for JavaScript Object Notation is nearly everywhere in the data science world. Similar to a data frame, a JSON object is a 'container' for data. The data it contains can have many different types. The basic structure is a set of key/value pairs. Let's look at the possible combinations for key/value pairs and a specific example.
 
 ```JSON
-# generally
+// generally
 {
   <string>: <string, number, object, array, true, false, null>
 }
 
-# example
+// example
 {
   "key1": "bla",
   "key2": 80,
