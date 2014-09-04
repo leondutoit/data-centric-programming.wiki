@@ -47,8 +47,20 @@ The short session above shows the very basics of working with JSON data in Pytho
 
 ### R
 
-Base R does not have capabilities for dealing with JSON data, so one has to refer to a package. There are about three different ones that provide roughly the same functionality. The example will show how to use the [jsonlite](https://github.com/jeroenooms/jsonlite) package.
+Base R does not have capabilities for dealing with JSON data, so one has to refer to a package. There are about three different ones that provide roughly the same functionality. The small example will show how to use the [jsonlite](https://github.com/jeroenooms/jsonlite) package.
 
 ```R
 library(jsonlite)
+
+# read the file
+data <- fromJSON("ex.json")
+
+# have a look
+str(data)
+
+# remove a key
+data$key1 <- NULL
+
+# serialize the list to JSON
+toJSON(data)
 ```
