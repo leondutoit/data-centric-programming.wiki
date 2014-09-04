@@ -25,7 +25,7 @@ When working with JSON data in Python and/or R, the same data will be represente
 The Python standard library ships with a module called `json` which gives the user the most functionality they typically need. However, it is common to install and use a more performant module named `ujson` (for ultra json). When your application demands speed this is a good idea. Both modules have the same interface for reading, writing and manipulating JSON data so it will not have much of an impact on your code. 
 
 ```python
-import ujson ans json
+import ujson as json
 ```
 
 ### R
