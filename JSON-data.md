@@ -26,9 +26,28 @@ The Python standard library ships with a module called `json` which gives the us
 
 ```python
 import ujson as json
+
+# read the file
+f = open("ex.json", "r")
+data = json.loads(f.read())
+f.close()
+
+# have a look at the data
+data.keys()
+data.values()
+
+# remove a key/value pair
+data.pop("key1")
+
+# serialize the dictionary to JSON
+json.dumps(data)
 ```
 
+The short session above shows the very basics of working with JSON data in Python.
+
 ### R
+
+Base R does not have capabilities for dealing with JSON data, so one has to refer to a package. There are about three different ones that provide roughly the same functionality. The example will show how to use the [jsonlite](https://github.com/jeroenooms/jsonlite) package.
 
 ```R
 library(jsonlite)
