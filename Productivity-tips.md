@@ -38,4 +38,4 @@ It takes time to learn things well enough that you can just do it without thinki
 
 ### Open source licenses
 
-The Open Source Initiative has a [sensible definition](http://opensource.org/osd) of what it means for software to be open source. They also provide a very good [overview](http://opensource.org/licenses) of widely used licenses. You will be using plenty of open source software and maybe even making some of your own, and knowing the licenses attached to different pieces of code is essential in this case.
+The Open Source Initiative has a [sensible definition](http://opensource.org/osd) of what it means for software to be open source. They also provide a very good [overview](http://opensource.org/licenses) of widely used licenses. You will be using plenty of open source software and maybe even making some of your own, and knowing the licenses attached to different pieces of code is essential in this case. For an interesting discussion look [here](http://nipy.sourceforge.net/nipy/devel/faq/johns_bsd_pitch.html).
