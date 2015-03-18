@@ -20,8 +20,6 @@
 
 [[Version control]]
 
-[[Vagrant VM]]
-
 [[Code conventions and style]]
 
 [[Documentation]]
